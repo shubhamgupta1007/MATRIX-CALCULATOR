@@ -1,2 +1,2 @@
 # MATRIX-CALCULATOR
-A console-based Matrix Calculator written in C++ using Object-Oriented Programming principles. Supports addition, subtraction, multiplication, transpose, determinant and inverse.
+A C++ Matrix Calculator that reads matrices from an input text file, performs operations such as addition, subtraction, multiplication, transpose, and writes the result to an output text file.
